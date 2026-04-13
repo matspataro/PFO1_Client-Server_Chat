@@ -1,0 +1,19 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# --- Base de Datos (SQLite) ---
+*.db
+*.db-journal
+
+# --- IDEs / Editores ---
+.vscode/
+.idea/
+.cursor/
+
+# --- OS temporales ---
+.DS_Store
+Thumbs.db
